@@ -24,7 +24,7 @@ On this page you can access the policies and statements that detail how the scho
 - [Equality and diversity policy](/documents/Equality-Diversity-Policy-2025.pdf)
 - [Equality Information Statement](/documents/Equality-Information-Statement-2026.pdf)
 - [EYFS policy](/documents/EYFS-Policy-March-2026.pdf)
-- [Health and safety policy](/documents/Health-and-Safety-Policy-Nov-2025.pdf)
+- [Health and safety policy](/documents/Health-and-Safety-Policy-Nov-2026.pdf)
 - [Learning Outside the Classroom (LOTC) Policy](/documents/LOTC-Policy-2024.pdf)
 - [MPS Charging and Remissions policy](/documents/MPS-Charging-Remissions-Policy-2024.pdf)
 - [Online safety policy](/documents/Online-safety-policy-March-2026.pdf)

@@ -917,7 +917,7 @@ PAGES = [{'src': 'home/index.md', 'out': '', 'section': '', 'title': 'Home'},
   'out': 'information/pupil-premium-statement/',
   'section': 'Information',
   'button_rows': {'PP_BUTTON': [{'label': 'Pupil Premium Strategy Statement 2025–2028',
-                                 'href': '/documents/Pupil_premium_strategy_statement-2025.docx',
+                                 'href': '/documents/Pupil-Premium-Strategy-Statement-2026.pdf',
                                  'color': 'navy'}]}},
  {'src': 'information/pe-grant-statement.md',
   'out': 'information/pe-grant-statement/',
@@ -1477,7 +1477,9 @@ EXTRA_REDIRECTS = {'/online-learning-resources/': '/learning/curriculum/',
  '/documents/Morfa-Bay-June-2026-NEW.pdf': '/documents/Morfa-Bay-June-2027-pixelated.pdf',
  '/documents/Bank-MDSA-2025-26.zip': '/documents/Bank-MDSA-2026-27.zip',
  '/documents/2026-10-MDSA-temp.zip': '/information/current-vacancies/',
- '/documents/T2_MP2_Active-Planet.docx': '/documents/T2_MP2_Active-Planet.pdf'}
+ '/documents/T2_MP2_Active-Planet.docx': '/documents/T2_MP2_Active-Planet.pdf',
+ '/documents/Health-and-Safety-Policy-Nov-2025.pdf': '/documents/Health-and-Safety-Policy-Nov-2026.pdf',
+ '/documents/Pupil_premium_strategy_statement-2025.docx': '/documents/Pupil-Premium-Strategy-Statement-2026.pdf'}
 
 def write_redirects():
     shutil.copy(_os.path.join(BASE, 'generator/redirects.txt'), os.path.join(DIST, '_redirects'))
