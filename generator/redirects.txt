@@ -106,4 +106,5 @@
 /documents/T2_MP2_Active-Planet.docx                         /documents/T2_MP2_Active-Planet.pdf 301
 /documents/Health-and-Safety-Policy-Nov-2025.pdf             /documents/Health-and-Safety-Policy-Nov-2026.pdf 301
 /documents/Pupil_premium_strategy_statement-2025.docx        /documents/Pupil-Premium-Strategy-Statement-2026.pdf 301
+/documents/Bank-PITP-2025-26.zip                             /documents/PITP-Assistant-Permanent-Nov-2026.zip 301
 /wp-content/uploads/:year/:month/:file                       /documents/:file 301

@@ -4,7 +4,7 @@ title: Current Vacancies
 
 # Current Vacancies
 
-Visits to the school are encouraged. Please contact the school office to arrange a visit (01666 823514 or admin@malmesbury-pri.wilts.sch.uk). An application pack for our current vacancies is usually available by contacting the school, and an application form and further information for all posts can be downloaded from this page.
+Visits to the school are encouraged. Please contact the school office to arrange a visit (01666 823514 or hr@malmesbury-pri.wilts.sch.uk). An application pack for our current vacancies is usually available by contacting the school, and an application form and further information for all posts can be downloaded from this page.
 
 Please note: we reserve the right to close vacancies early if we receive sufficient applications for a role, or if circumstances change.
 
