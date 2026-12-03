@@ -8,6 +8,18 @@ Visits to the school are encouraged. Please contact the school office to arrange
 
 Please note: we reserve the right to close vacancies early if we receive sufficient applications for a role, or if circumstances change.
 
+## Breakfast and After School Club Assistant (permanent)
+Are you looking to work in a school? Do you want flexible hours to work when suits you? We wish to appoint a committed and caring Breakfast and After School Club Assistant to join our outstanding staff team to help provide before and after school childcare with our popular Breakfast and After School Club ‘Peas in the Pod’. We offer wraparound childcare from 7.45 – 8.45 and 15:15 – 18:00 five days a week, term time only, and the successful applicants will be responsible for carrying out all duties involved in delivering the clubs to the children, under the direction of the senior staff. Please see the job description for a full list of responsibilities.
+
+- Contract: Permanent
+- Hours of work: 2 hours 30 minutes per week, Tuesday and Wednesday 07:25 – 08:40, with the possibility of additional hours, permanent and bank
+- Salary: Grade D, Point 4-6; (£13.48 – £13.92 per hour) and membership of the Local Government Pension Scheme
+- Commencement date: To be confirmed
+- Advertisement closing date: 17th December 2026
+- Interview date: To be confirmed
+
+<!-- VAC_PITP_PERM -->
+
 ## ‘Bank’ Midday Supervisory Assistant (MDSA)
 We wish to appoint a committed and caring ‘bank’ lunchtime assistant to join our outstanding staff team. The successful applicant might be required to help serve food to our reception children and then help clear the hall. They could also work with any of our children from Reception to Year 6 supporting lunchtime and playtime.
 
