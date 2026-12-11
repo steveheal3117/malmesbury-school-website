@@ -18,6 +18,18 @@ title: News
 
 ## Events
 
+**December 2026:** We’re delighted to congratulate Miss Houghton on winning the Walkers’ Do Us a Flavour competition! Her Salt & Pepper Chicken crisps will be returning to shops as part of the permanent Walkers range.
+
+The children have been asking Miss Houghton for news every day, so there was huge excitement when she revealed her win in assembly wearing her inflatable chicken costume! They absolutely loved it, and it was a wonderful moment to share as a school.
+
+Miss Houghton would like to thank all the children and families who bought a packet, sent encouraging messages and supported her throughout the competition. Your kindness and enthusiasm have meant so much to her.
+
+Congratulations, Miss Houghton! We’re all incredibly pleased for you!
+
+<!-- WALKERS_PHOTO -->
+
+<div class="news-gap"></div>
+
 **October 2026:** A Planetarium came to school and it filled one half of the hall! Years 5 and 6 are studying Space Explorers this term, but all the children got a session inside, learning about our universe. After school, other community groups visited. Many thanks to the FOMPS who paid for this special treat!
 
 <!-- PLANETARIUM_PHOTO -->

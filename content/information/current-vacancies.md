@@ -12,8 +12,8 @@ Please note: we reserve the right to close vacancies early if we receive suffici
 Are you looking to work in a school? Do you want flexible hours to work when suits you? We wish to appoint a committed and caring Breakfast and After School Club Assistant to join our outstanding staff team to help provide before and after school childcare with our popular Breakfast and After School Club ‘Peas in the Pod’. We offer wraparound childcare from 7.45 – 8.45 and 15:15 – 18:00 five days a week, term time only, and the successful applicants will be responsible for carrying out all duties involved in delivering the clubs to the children, under the direction of the senior staff. Please see the job description for a full list of responsibilities.
 
 - Contract: Permanent
-- Hours of work: 2 hours 30 minutes per week, Tuesday and Wednesday 07:25 – 08:40, with the possibility of additional hours, permanent and bank
-- Salary: Grade D, Point 4-6; (£13.48 – £13.92 per hour) and membership of the Local Government Pension Scheme
+- Hours of work: 11 hours per week, Monday to Thursday 07:25 – 08:40 and Wednesday and Thursday 15:00 – 18:00 with the possibility of additional hours, permanent and bank
+- Salary: Grade D, Point 4-6; (£13.48 – £13.92 per hour). Actual Pay p.a. £6,482.14 - £6,840.73 and membership of the Local Government Pension Scheme
 - Commencement date: To be confirmed
 - Advertisement closing date: 17th December 2026
 - Interview date: To be confirmed

@@ -132,7 +132,7 @@ def render_homepage(root):
         return f'<a class="home-card" href="{root}{href}"><img src="{icons}{icon}" alt="" class="home-card-icon" loading="lazy"><h3>{title}</h3><p>{text}</p></a>'
     hero = '<section class="home-hero"><p class="home-hero-vision">&lsquo;Growing together in wisdom and love; discovering life in all its fullness.&rsquo;</p><p>Welcome to the website of Malmesbury C of E Primary School. We are a school of around 400 pupils, in the historic Wiltshire town of Malmesbury. Our vision statement above summarises everything we aim for: a sense of community, deep learning, emotional flourishing, the excitement of discovery and setting children on a pathway to a fulfilling life.</p><p>This site is full of useful information for anyone with a child at the school, thinking of joining us or just interested in the amazing things which happen here.</p></section>'
     actions = '<h2>Quick Actions</h2><div class="home-cards home-cards-3">' + card('information/term-dates/index.html', 'icon-calendar.png', 'Term Dates', 'School term dates, holidays and training (TD) days for the year.') + card('school-tours/index.html', 'icon-newsletter.png', 'School Tours', 'Booking a date for a school tour for Sept 2027 new starters.') + card('breakfast-club/index.html', 'icon-user.png', 'Peas in the Pod', 'Find out more about our on-site before and after school childcare.') + '</div>'
-    news_items = [('news/index.html', 'October 2026: A Planetarium came to school!', 'It filled one half of the hall! Years 5 and 6 are studying Space Explorers this term, but all the children got a session inside …'), ('news/index.html', 'August 2026: SIAMS report published', 'Malmesbury CE Primary School&rsquo;s SIAMS report has been published. We are delighted with our new SIAMS report …'), ('news/index.html', 'July 2026: World Cup breakfast on BBC Breakfast', 'Children arrived early to watch a World Cup match before school. BBC Breakfast came to school and broadcast the event live …')]
+    news_items = [('news/index.html', 'December 2026: Miss Houghton wins Walkers’ Do Us a Flavour!', 'We’re delighted to congratulate Miss Houghton on winning the Walkers’ Do Us a Flavour competition! Her Salt &amp; Pepper Chicken crisps …'), ('news/index.html', 'October 2026: A Planetarium came to school!', 'It filled one half of the hall! Years 5 and 6 are studying Space Explorers this term, but all the children got a session inside …'), ('news/index.html', 'August 2026: SIAMS report published', 'Malmesbury CE Primary School&rsquo;s SIAMS report has been published. We are delighted with our new SIAMS report …')]
     news_cards = ''.join((f'<article class="news-card"><h3><a href="{root}{href}">{title}</a></h3><p>{excerpt}</p><a class="read-more" href="{root}{href}">Read more &rarr;</a></article>' for href, title, excerpt in news_items))
     news = f'<h2>News &amp; Events</h2><div class="news-cards">{news_cards}</div><p class="see-all"><a href="{root}news/index.html">See all news &rarr;</a></p>'
     find_us = f'<section class="home-find-us"><div class="home-find-us-text"><h2>Find Us</h2><p>Malmesbury CE Primary School, Tetbury Hill, Malmesbury, Wiltshire, SN16 9JR.</p><p><a href="{root}travel/index.html">Travel and directions &rarr;</a></p></div><img src="{icons}map.gif" alt="Map showing the school&rsquo;s location in Malmesbury" class="home-find-us-map" loading="lazy"></section>'
@@ -311,7 +311,8 @@ PAGES = [{'src': 'home/index.md', 'out': '', 'section': '', 'title': 'Home'},
                                          {'label': 'Primary Post 270 – June 2026',
                                           'href': '/documents/Primary-Post-270-June-2026.pdf',
                                           'color': 'teal'}]},
-  'portraits': {'PLANETARIUM_PHOTO': {'src': 'photos/planetarium.jpg',
+  'portraits': {'WALKERS_PHOTO': {'src': 'photos/walkers-competition-winner.jpg', 'cls': 'news-photo', 'alt': 'Miss Houghton in a crown, riding an inflatable chicken costume in the school hall and holding a packet of Walkers Salt and Pepper Chicken crisps'},
+                'PLANETARIUM_PHOTO': {'src': 'photos/planetarium.jpg',
                                       'cls': 'news-photo',
                                       'alt': 'An inflatable purple and silver striped planetarium dome set '
                                              'up in the school hall'},
@@ -551,13 +552,13 @@ PAGES = [{'src': 'home/index.md', 'out': '', 'section': '', 'title': 'Home'},
   'out': 'information/current-vacancies/',
   'section': 'Information',
   'button_rows': {'VAC_PITP_PERM': [{'label': 'Further information and application form',
-                                     'href': '/documents/PITP-Assistant-Permanent-Nov-2026.zip',
+                                     'href': '/documents/PITP-Assistant-Dec-2026.zip',
                                      'color': 'navy'}],
                   'VAC_BANK_MDSA': [{'label': 'Further information and application form',
                                      'href': '/documents/Bank-MDSA-2026-27.zip',
                                      'color': 'navy'}],
                   'VAC_BANK_PITP': [{'label': 'Further information and application form',
-                                     'href': '/documents/PITP-Assistant-Permanent-Nov-2026.zip',
+                                     'href': '/documents/PITP-Assistant-Dec-2026.zip',
                                      'color': 'navy'}]}},
  {'src': 'information/term-dates.md',
   'out': 'information/term-dates/',
@@ -1481,7 +1482,8 @@ EXTRA_REDIRECTS = {'/online-learning-resources/': '/learning/curriculum/',
  '/documents/Bank-MDSA-2025-26.zip': '/documents/Bank-MDSA-2026-27.zip',
  '/documents/2026-10-MDSA-temp.zip': '/information/current-vacancies/',
  '/documents/T2_MP2_Active-Planet.docx': '/documents/T2_MP2_Active-Planet.pdf',
- '/documents/Bank-PITP-2025-26.zip': '/documents/PITP-Assistant-Permanent-Nov-2026.zip',
+ '/documents/Bank-PITP-2025-26.zip': '/documents/PITP-Assistant-Dec-2026.zip',
+ '/documents/PITP-Assistant-Permanent-Nov-2026.zip': '/documents/PITP-Assistant-Dec-2026.zip',
  '/documents/Health-and-Safety-Policy-Nov-2025.pdf': '/documents/Health-and-Safety-Policy-Nov-2026.pdf',
  '/documents/Pupil_premium_strategy_statement-2025.docx': '/documents/Pupil-Premium-Strategy-Statement-2026.pdf'}
 
