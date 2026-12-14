@@ -19,6 +19,8 @@ Contact: admin@malmesbury-pri.wilts.sch.uk for further help.
 ## Menus
 - [AUTUMN MENU 2026/27](/documents/Autumn-Menu-26_27.pdf) (download)
 - [AUTUMN MENU ALLERGENS 2026/27](/documents/Autumn-Allergens-2026_27.pdf) (download)
+- [SPRING MENU 2026/27](/documents/Spring-Menu-26_27.pdf) (download)
+- [SPRING MENU ALLERGENS 2026/27](/documents/Spring-Allergens-2026_27.pdf) (download)
 
 The school kitchen provides a choice of hot meals and school packed lunches daily. Hot lunches are served every day on a three-week menu rotation, with different menus for Autumn, Spring and Summer terms. Main and vegetarian options, jacket potatoes with various fillings, and sandwiches with cheese, ham or tuna are offered.
 
